@@ -1,0 +1,5 @@
+$ ./build/lens-optics single --f 50 --do 150
+Thin lens: f = 50.0000 mm, do = 150.0000 mm
+di = 75.0000 mm
+magnification m = -0.5000
+image type = real, inverted

@@ -1,0 +1,7 @@
+$ ./build/lens-optics system --f1 50 --f2 25 --separation 125 --do 150
+Two-lens system: f1 = 50.0000 mm, f2 = 25.0000 mm, separation = 125.0000 mm
+lens 1: di1 = 75.0000 mm, m1 = -0.5000
+lens 2: do2 = 50.0000 mm, di2 = 50.0000 mm, m2 = -1.0000
+total magnification = 0.5000
+ABCD matrix = [[-1.5000, 125.0000], [0.040000, -4.0000]]
+effective focal length = -25.0000 mm

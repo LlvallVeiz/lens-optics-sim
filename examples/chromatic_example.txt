@@ -1,0 +1,5 @@
+$ ./build/lens-optics chromatic --r1 100 --r2 -100 --lambda1 486 --lambda2 656
+Chromatic (BK7 Cauchy approx A=1.5046, B=0.00420 um^2): R1 = 100.0000 mm, R2 = -100.0000 mm
+lambda = 486 nm: n = 1.522382, f = 95.7154 mm
+lambda = 656 nm: n = 1.514360, f = 97.2082 mm
+focal shift (lambda2 - lambda1) = 1.4928 mm
